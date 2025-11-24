@@ -13,16 +13,6 @@ Aplikasi ini dibuat untuk tugas mata kuliah Pemrograman Mobile menggunakan frame
 •	✅ UI sederhana dan mudah digunakan
 •	✅ Responsive design
 
--	 Screenshots
-Home Screen
-<img src="screenshots/home.png" width="250"> 
-Halaman utama dengan 3 kategori
-Product List
-<img src="screenshots/product_list.png" width="250"> 
-Daftar produk dalam grid 2 kolom
-Product Detail
-<img src="screenshots/detail.png" width="250"> 
-Detail produk dengan harga
 -	Teknologi
 Teknologi	Versi	Deskripsi
 Flutter	3.35.7	Framework UI
@@ -38,7 +28,7 @@ myshop_mini/
 ├── test/                      # Unit tests
 ├── pubspec.yaml              # Dependencies
 └── README.md                 # Dokumentasi
-________________________________________
+
 -	Cara Menjalankan
 Prerequisites
 Pastikan sudah terinstall:
@@ -55,7 +45,7 @@ Langkah-langkah
 7.	flutter run
 8.	Build APK (opsional)
 9.	flutter build apk --release
-________________________________________
+
 -	Widget yang Digunakan
 Layout Widgets
 •	Scaffold - Struktur dasar halaman
